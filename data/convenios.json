@@ -1,0 +1,2890 @@
+{
+ "version": 1,
+ "revision": "2026-12-19",
+ "conventions": [
+  {
+   "sector": "frutas_granada",
+   "name": "Manipulado y envasado de frutas - Granada",
+   "place": "Granada",
+   "summary": "Frutas y hortalizas de la provincia de Granada",
+   "reference": "BOP-GRA-2026-005003",
+   "officialUrl": "https://bop.dipgra.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1768176033627-final-7144fa4c.pdf",
+   "features": [
+    "comparator",
+    "claims",
+    "assistant",
+    "unionNews",
+    "hoursBank",
+    "granadaRules"
+   ],
+   "extraPays": 2,
+   "contracts": [
+    {
+     "type": "fixed_discontinuous",
+     "label": "Fijo discontinuo · por horas"
+    },
+    {
+     "type": "fixed",
+     "label": "Fijo · por horas"
+    },
+    {
+     "type": "fixed",
+     "label": "Fijo · sueldo mensual",
+     "monthly": true
+    }
+   ],
+   "positions": [
+    {
+     "id": "mozo",
+     "name": "Mozo/a de almacén"
+    },
+    {
+     "id": "manipulador",
+     "name": "Manipulador/a"
+    },
+    {
+     "id": "jefe",
+     "name": "Jefa/Jefe de linea y equipo"
+    },
+    {
+     "id": "oficial_mantenimiento",
+     "name": "Mantenimiento",
+     "monthly": true,
+     "base": 1342.05,
+     "carencia": 8.05,
+     "proration": 232.84
+    },
+    {
+     "id": "gr_ayudante_mantenimiento",
+     "name": "Ayudante de mantenimiento",
+     "monthly": true,
+     "base": 1324.73,
+     "carencia": 7.95,
+     "proration": 220.79,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 10.95,
+      "nightRest": 10.95,
+      "extra": 11.73,
+      "extraNight22": 14.86,
+      "extraNightRest": 14.86,
+      "extraHolidayNight22": 18.76,
+      "extraHolidayNightRest": 18.76,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_maestro_taller",
+     "name": "Maestro/a de taller y mantenimiento",
+     "monthly": true,
+     "base": 1564.05,
+     "carencia": 9.38,
+     "proration": 260.68,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 10.95,
+      "nightRest": 10.95,
+      "extra": 11.73,
+      "extraNight22": 14.86,
+      "extraNightRest": 14.86,
+      "extraHolidayNight22": 18.76,
+      "extraHolidayNightRest": 18.76,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_limpieza",
+     "name": "Personal de limpieza",
+     "monthly": true,
+     "base": 1184.0,
+     "carencia": 5.29,
+     "proration": 197.33,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 10.95,
+      "nightRest": 10.95,
+      "extra": 11.73,
+      "extraNight22": 14.86,
+      "extraNightRest": 14.86,
+      "extraHolidayNight22": 18.76,
+      "extraHolidayNightRest": 18.76,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_capataz",
+     "name": "Capataz",
+     "monthly": true,
+     "base": 1200.3,
+     "carencia": 7.2,
+     "proration": 200.05,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_conductor1",
+     "name": "Conductor/a, carnet de 1.ª",
+     "monthly": true,
+     "base": 1456.78,
+     "carencia": 8.74,
+     "proration": 242.8,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_conductor2",
+     "name": "Conductor/a, carnet de 2.ª",
+     "monthly": true,
+     "base": 1342.05,
+     "carencia": 8.05,
+     "proration": 223.68,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_encargado_almacen",
+     "name": "Encargado/a de almacén",
+     "monthly": true,
+     "base": 1456.78,
+     "carencia": 8.74,
+     "proration": 242.8,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_encargado_sucursal",
+     "name": "Encargado/a de sucursal",
+     "monthly": true,
+     "base": 1456.78,
+     "carencia": 8.74,
+     "proration": 242.8,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_encargado_general",
+     "name": "Encargado/a general",
+     "monthly": true,
+     "base": 1699.67,
+     "carencia": 10.19,
+     "proration": 283.28,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_auxiliar_admin",
+     "name": "Auxiliar administrativo/a",
+     "monthly": true,
+     "base": 1325.33,
+     "carencia": 7.95,
+     "proration": 220.89,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_oficial_admin",
+     "name": "Oficial administrativo/a",
+     "monthly": true,
+     "base": 1375.16,
+     "carencia": 8.24,
+     "proration": 229.19,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_contable",
+     "name": "Contable y cajero/a",
+     "monthly": true,
+     "base": 1469.16,
+     "carencia": 8.82,
+     "proration": 244.86,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_jefe_seccion",
+     "name": "Jefe/a de sección y titulado/a de grado medio",
+     "monthly": true,
+     "base": 1564.05,
+     "carencia": 9.38,
+     "proration": 260.68,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_jefe_admin",
+     "name": "Jefe/a administrativo/a",
+     "monthly": true,
+     "base": 1671.28,
+     "carencia": 10.03,
+     "proration": 278.55,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_programador",
+     "name": "Programador/a",
+     "monthly": true,
+     "base": 1564.05,
+     "carencia": 9.38,
+     "proration": 260.68,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_tecnico",
+     "name": "Técnico/a no titulado/a agrario o comercial",
+     "monthly": true,
+     "base": 1564.05,
+     "carencia": 9.38,
+     "proration": 260.68,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_comprador",
+     "name": "Comprador/a vendedor/a",
+     "monthly": true,
+     "base": 1564.05,
+     "carencia": 9.38,
+     "proration": 260.68,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_jefe_ventas",
+     "name": "Jefe/a de ventas y compras",
+     "monthly": true,
+     "base": 1699.67,
+     "carencia": 10.19,
+     "proration": 283.28,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_jefe_personal",
+     "name": "Jefe/a de personal y titulado/a superior",
+     "monthly": true,
+     "base": 1699.67,
+     "carencia": 10.19,
+     "proration": 283.28,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    },
+    {
+     "id": "gr_director",
+     "name": "Director/a",
+     "monthly": true,
+     "base": 1919.63,
+     "carencia": 11.52,
+     "proration": 319.94,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 9.77,
+      "nightRest": 11.73,
+      "extra": 11.73,
+      "extraNight22": 13.68,
+      "extraNightRest": 15.63,
+      "extraHolidayNight22": 17.58,
+      "extraHolidayNightRest": 19.54,
+      "holiday": 11.73,
+      "extraHoliday": 15.63
+     }
+    }
+   ],
+   "placeExample": "Loja, Granada",
+   "detect": [
+    "granada"
+   ]
+  },
+  {
+   "sector": "frutas_almeria",
+   "name": "Manipulado y envasado de frutas, hortalizas y flores - Almería",
+   "place": "Almería",
+   "summary": "Frutas, hortalizas y flores de la provincia de Almería",
+   "reference": "BOP de Almería n.º 201 (20/10/2021) y tablas de 2026 en el n.º 179 (16/09/2026)",
+   "officialUrl": "https://ccoo.app/convenio/convenio-colectivo-manipulado-y-envasado-de-frutas-hortalizas-y-flores-de-almeria/",
+   "notice": "El 27/11/2026 se firmó un convenio nuevo, con efectos desde el 1/12/2026. Sus tablas aún no se han publicado: la app usa las de 2026, las últimas oficiales.",
+   "highlights": [
+    "Hora extra: a partir de 9 h al día. Desde la hora 47 de la semana también se paga a ese precio.",
+    "Noche, de 22:00 a 6:00: 25 % más. Si tu empresa trabaja a turnos, actívalo en Otros conceptos y la noche irá sin plus.",
+    "Domingos y festivos: el doble.",
+    "Pagas extra: por horas van dentro del precio de la hora. Con sueldo mensual son dos pagas y el 70 % de otra en marzo.",
+    "Vacaciones: 30 días naturales. Por horas se cobran aparte, cuando las disfrutas.",
+    "Descanso de 20 minutos pagado si trabajas 5 horas seguidas o más.",
+    "Transporte: 1 € por día si la empresa no lo pone. Actívalo en Otros conceptos.",
+    "Premio de constancia: una mensualidad a los 10 años los fijos, o a los 2.200 días de alta los fijos discontinuos (como mínimo 225 h)."
+   ],
+   "features": [
+    "vacationApart"
+   ],
+   "extraPays": 2.7,
+   "contracts": [
+    {
+     "type": "fixed_discontinuous",
+     "label": "Fijo discontinuo · por horas"
+    },
+    {
+     "type": "temporary",
+     "label": "Eventual · por horas"
+    },
+    {
+     "type": "fixed",
+     "label": "Fijo · sueldo mensual",
+     "monthly": true
+    },
+    {
+     "type": "fixed",
+     "label": "Fijo · por horas"
+    }
+   ],
+   "positions": [
+    {
+     "id": "al_manipulado",
+     "name": "Manipulado y envasado",
+     "rates": {
+      "normal": 8.5813,
+      "carencia": 0,
+      "night22": 10.7266,
+      "nightRest": 10.7266,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     },
+     "vacationDay": 47.48
+    },
+    {
+     "id": "al_mozo",
+     "name": "Mozo/a, peón o flejador/a",
+     "rates": {
+      "normal": 8.5813,
+      "carencia": 0,
+      "night22": 10.7266,
+      "nightRest": 10.7266,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     },
+     "vacationDay": 47.48
+    },
+    {
+     "id": "al_especialista",
+     "name": "Especialista",
+     "rates": {
+      "normal": 8.8474,
+      "carencia": 0,
+      "night22": 11.0593,
+      "nightRest": 11.0593,
+      "extra": 10.91,
+      "extraNight22": 13.1219,
+      "extraNightRest": 13.1219,
+      "extraHolidayNight22": 21.9693,
+      "extraHolidayNightRest": 21.9693,
+      "holiday": 17.6948,
+      "extraHoliday": 19.7574
+     },
+     "vacationDay": 48.96
+    },
+    {
+     "id": "al_jefe_linea",
+     "name": "Jefe/a de línea",
+     "rates": {
+      "normal": 9.1013,
+      "carencia": 0,
+      "night22": 11.3766,
+      "nightRest": 11.3766,
+      "extra": 11.23,
+      "extraNight22": 13.5053,
+      "extraNightRest": 13.5053,
+      "extraHolidayNight22": 22.6066,
+      "extraHolidayNightRest": 22.6066,
+      "holiday": 18.2026,
+      "extraHoliday": 20.3313
+     },
+     "vacationDay": 50.36
+    },
+    {
+     "id": "al_oficio",
+     "name": "Oficio de primera (mecánica, electricidad, carpintería)",
+     "rates": {
+      "normal": 9.1013,
+      "carencia": 0,
+      "night22": 11.3766,
+      "nightRest": 11.3766,
+      "extra": 11.23,
+      "extraNight22": 13.5053,
+      "extraNightRest": 13.5053,
+      "extraHolidayNight22": 22.6066,
+      "extraHolidayNightRest": 22.6066,
+      "holiday": 18.2026,
+      "extraHoliday": 20.3313
+     },
+     "vacationDay": 50.36
+    },
+    {
+     "id": "al_limpieza",
+     "name": "Limpieza",
+     "rates": {
+      "normal": 8.5813,
+      "carencia": 0,
+      "night22": 10.7266,
+      "nightRest": 10.7266,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     },
+     "vacationDay": 47.48
+    },
+    {
+     "id": "al_vigilancia",
+     "name": "Vigilancia o sereno/a",
+     "rates": {
+      "normal": 8.5813,
+      "carencia": 0,
+      "night22": 10.7266,
+      "nightRest": 10.7266,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     },
+     "vacationDay": 47.48
+    },
+    {
+     "id": "al_manipulado_mes",
+     "name": "Manipulado y envasado",
+     "monthly": true,
+     "base": 1162.86,
+     "carencia": 0,
+     "proration": 261.64,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.1453,
+      "nightRest": 2.1453,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     }
+    },
+    {
+     "id": "al_mozo_mes",
+     "name": "Mozo/a, peón o flejador/a",
+     "monthly": true,
+     "base": 1162.86,
+     "carencia": 0,
+     "proration": 261.64,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.1453,
+      "nightRest": 2.1453,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     }
+    },
+    {
+     "id": "al_especialista_mes",
+     "name": "Especialista",
+     "monthly": true,
+     "base": 1198.91,
+     "carencia": 0,
+     "proration": 269.75,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.2119,
+      "nightRest": 2.2119,
+      "extra": 10.91,
+      "extraNight22": 13.1219,
+      "extraNightRest": 13.1219,
+      "extraHolidayNight22": 21.9693,
+      "extraHolidayNightRest": 21.9693,
+      "holiday": 17.6948,
+      "extraHoliday": 19.7574
+     }
+    },
+    {
+     "id": "al_jefe_linea_mes",
+     "name": "Jefe/a de línea",
+     "monthly": true,
+     "base": 1233.33,
+     "carencia": 0,
+     "proration": 277.5,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.2754,
+      "nightRest": 2.2754,
+      "extra": 11.23,
+      "extraNight22": 13.5054,
+      "extraNightRest": 13.5054,
+      "extraHolidayNight22": 22.6068,
+      "extraHolidayNightRest": 22.6068,
+      "holiday": 18.2028,
+      "extraHoliday": 20.3314
+     }
+    },
+    {
+     "id": "al_oficio_mes",
+     "name": "Oficio de primera (mecánica, electricidad, carpintería)",
+     "monthly": true,
+     "base": 1233.33,
+     "carencia": 0,
+     "proration": 277.5,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.2754,
+      "nightRest": 2.2754,
+      "extra": 11.23,
+      "extraNight22": 13.5054,
+      "extraNightRest": 13.5054,
+      "extraHolidayNight22": 22.6068,
+      "extraHolidayNightRest": 22.6068,
+      "holiday": 18.2028,
+      "extraHoliday": 20.3314
+     }
+    },
+    {
+     "id": "al_limpieza_mes",
+     "name": "Limpieza",
+     "monthly": true,
+     "base": 1162.86,
+     "carencia": 0,
+     "proration": 261.64,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.1453,
+      "nightRest": 2.1453,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     }
+    },
+    {
+     "id": "al_vigilancia_mes",
+     "name": "Vigilancia o sereno/a",
+     "monthly": true,
+     "base": 1162.86,
+     "carencia": 0,
+     "proration": 261.64,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.1453,
+      "nightRest": 2.1453,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     }
+    },
+    {
+     "id": "al_conductor_mes",
+     "name": "Conductor/a repartidor/a",
+     "monthly": true,
+     "base": 1494.97,
+     "carencia": 0,
+     "proration": 336.37,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.7581,
+      "nightRest": 2.7581,
+      "extra": 13.52,
+      "extraNight22": 16.2781,
+      "extraNightRest": 16.2781,
+      "extraHolidayNight22": 27.3103,
+      "extraHolidayNightRest": 27.3103,
+      "holiday": 22.0644,
+      "extraHoliday": 24.5522
+     }
+    },
+    {
+     "id": "al_telefonista_mes",
+     "name": "Telefonista",
+     "monthly": true,
+     "base": 1162.86,
+     "carencia": 0,
+     "proration": 261.64,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.1453,
+      "nightRest": 2.1453,
+      "extra": 10.55,
+      "extraNight22": 12.6953,
+      "extraNightRest": 12.6953,
+      "extraHolidayNight22": 21.2766,
+      "extraHolidayNightRest": 21.2766,
+      "holiday": 17.1626,
+      "extraHoliday": 19.1313
+     }
+    },
+    {
+     "id": "al_auxiliar_admin_mes",
+     "name": "Auxiliar administrativo/a o secretario/a",
+     "monthly": true,
+     "base": 1372.87,
+     "carencia": 0,
+     "proration": 308.9,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 2.5328,
+      "nightRest": 2.5328,
+      "extra": 12.41,
+      "extraNight22": 14.9428,
+      "extraNightRest": 14.9428,
+      "extraHolidayNight22": 25.0739,
+      "extraHolidayNightRest": 25.0739,
+      "holiday": 20.2622,
+      "extraHoliday": 22.5411
+     }
+    },
+    {
+     "id": "al_oficial_admin_mes",
+     "name": "Oficial administrativo/a",
+     "monthly": true,
+     "base": 1678.0,
+     "carencia": 0,
+     "proration": 377.55,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.0957,
+      "nightRest": 3.0957,
+      "extra": 15.15,
+      "extraNight22": 18.2457,
+      "extraNightRest": 18.2457,
+      "extraHolidayNight22": 30.6285,
+      "extraHolidayNightRest": 30.6285,
+      "holiday": 24.7656,
+      "extraHoliday": 27.5328
+     }
+    },
+    {
+     "id": "al_operador_mes",
+     "name": "Operador/a",
+     "monthly": true,
+     "base": 1678.0,
+     "carencia": 0,
+     "proration": 377.55,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.0957,
+      "nightRest": 3.0957,
+      "extra": 15.15,
+      "extraNight22": 18.2457,
+      "extraNightRest": 18.2457,
+      "extraHolidayNight22": 30.6285,
+      "extraHolidayNightRest": 30.6285,
+      "holiday": 24.7656,
+      "extraHoliday": 27.5328
+     }
+    },
+    {
+     "id": "al_contable_mes",
+     "name": "Contable",
+     "monthly": true,
+     "base": 1830.57,
+     "carencia": 0,
+     "proration": 411.88,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.3772,
+      "nightRest": 3.3772,
+      "extra": 16.56,
+      "extraNight22": 19.9372,
+      "extraNightRest": 19.9372,
+      "extraHolidayNight22": 33.4459,
+      "extraHolidayNightRest": 33.4459,
+      "holiday": 27.0174,
+      "extraHoliday": 30.0687
+     }
+    },
+    {
+     "id": "al_jefe_admin_mes",
+     "name": "Jefe/a administrativo/a",
+     "monthly": true,
+     "base": 2074.42,
+     "carencia": 0,
+     "proration": 466.74,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.8271,
+      "nightRest": 3.8271,
+      "extra": 18.73,
+      "extraNight22": 22.5571,
+      "extraNightRest": 22.5571,
+      "extraHolidayNight22": 37.8653,
+      "extraHolidayNightRest": 37.8653,
+      "holiday": 30.6164,
+      "extraHoliday": 34.0382
+     }
+    },
+    {
+     "id": "al_ayudante_comercial_mes",
+     "name": "Ayudante comercial",
+     "monthly": true,
+     "base": 1739.05,
+     "carencia": 0,
+     "proration": 391.29,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.2084,
+      "nightRest": 3.2084,
+      "extra": 15.71,
+      "extraNight22": 18.9184,
+      "extraNightRest": 18.9184,
+      "extraHolidayNight22": 31.7518,
+      "extraHolidayNightRest": 31.7518,
+      "holiday": 25.6668,
+      "extraHoliday": 28.5434
+     }
+    },
+    {
+     "id": "al_jefe_comercial_mes",
+     "name": "Jefe/a comercial",
+     "monthly": true,
+     "base": 2135.59,
+     "carencia": 0,
+     "proration": 480.51,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.9399,
+      "nightRest": 3.9399,
+      "extra": 19.32,
+      "extraNight22": 23.2599,
+      "extraNightRest": 23.2599,
+      "extraHolidayNight22": 39.0195,
+      "extraHolidayNightRest": 39.0195,
+      "holiday": 31.5192,
+      "extraHoliday": 35.0796
+     }
+    },
+    {
+     "id": "al_jefe_almacen_mes",
+     "name": "Jefe/a de almacén",
+     "monthly": true,
+     "base": 2074.54,
+     "carencia": 0,
+     "proration": 466.77,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.8273,
+      "nightRest": 3.8273,
+      "extra": 18.73,
+      "extraNight22": 22.5573,
+      "extraNightRest": 22.5573,
+      "extraHolidayNight22": 37.8664,
+      "extraHolidayNightRest": 37.8664,
+      "holiday": 30.6182,
+      "extraHoliday": 34.0391
+     }
+    },
+    {
+     "id": "al_interprete_mes",
+     "name": "Intérprete",
+     "monthly": true,
+     "base": 1678.0,
+     "carencia": 0,
+     "proration": 377.55,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.0957,
+      "nightRest": 3.0957,
+      "extra": 15.15,
+      "extraNight22": 18.2457,
+      "extraNightRest": 18.2457,
+      "extraHolidayNight22": 30.6285,
+      "extraHolidayNightRest": 30.6285,
+      "holiday": 24.7656,
+      "extraHoliday": 27.5328
+     }
+    },
+    {
+     "id": "al_ayudante_tecnico_mes",
+     "name": "Ayudante técnico/a titulado/a",
+     "monthly": true,
+     "base": 1678.0,
+     "carencia": 0,
+     "proration": 377.55,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.0957,
+      "nightRest": 3.0957,
+      "extra": 15.15,
+      "extraNight22": 18.2457,
+      "extraNightRest": 18.2457,
+      "extraHolidayNight22": 30.6285,
+      "extraHolidayNightRest": 30.6285,
+      "holiday": 24.7656,
+      "extraHoliday": 27.5328
+     }
+    },
+    {
+     "id": "al_titulado_medio_mes",
+     "name": "Titulado/a de grado medio",
+     "monthly": true,
+     "base": 2074.54,
+     "carencia": 0,
+     "proration": 466.77,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 3.8273,
+      "nightRest": 3.8273,
+      "extra": 18.73,
+      "extraNight22": 22.5573,
+      "extraNightRest": 22.5573,
+      "extraHolidayNight22": 37.8664,
+      "extraHolidayNightRest": 37.8664,
+      "holiday": 30.6182,
+      "extraHoliday": 34.0391
+     }
+    },
+    {
+     "id": "al_titulado_superior_mes",
+     "name": "Titulado/a superior",
+     "monthly": true,
+     "base": 2288.15,
+     "carencia": 0,
+     "proration": 514.83,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 4.2214,
+      "nightRest": 4.2214,
+      "extra": 20.68,
+      "extraNight22": 24.9014,
+      "extraNightRest": 24.9014,
+      "extraHolidayNight22": 41.7868,
+      "extraHolidayNightRest": 41.7868,
+      "holiday": 33.7708,
+      "extraHoliday": 37.5654
+     }
+    },
+    {
+     "id": "al_director_mes",
+     "name": "Director/a general",
+     "monthly": true,
+     "base": 2288.15,
+     "carencia": 0,
+     "proration": 514.83,
+     "rates": {
+      "normal": 0,
+      "carencia": 0,
+      "night22": 4.2214,
+      "nightRest": 4.2214,
+      "extra": 20.68,
+      "extraNight22": 24.9014,
+      "extraNightRest": 24.9014,
+      "extraHolidayNight22": 41.7868,
+      "extraHolidayNightRest": 41.7868,
+      "holiday": 33.7708,
+      "extraHoliday": 37.5654
+     }
+    }
+   ],
+   "rules": [
+    {
+     "dailyLimit": 9,
+     "firstNightTo": "22:00",
+     "eveFrom": "24:00"
+    }
+   ],
+   "concepts": [
+    {
+     "id": "almeria_semana_1",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 1.9687,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_manipulado",
+      "al_mozo",
+      "al_limpieza",
+      "al_vigilancia"
+     ]
+    },
+    {
+     "id": "almeria_semana_2",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 2.0626,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_especialista"
+     ]
+    },
+    {
+     "id": "almeria_semana_3",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 2.1287,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_jefe_linea",
+      "al_oficio"
+     ]
+    },
+    {
+     "id": "almeria_semana_4",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 10.55,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_manipulado_mes",
+      "al_mozo_mes",
+      "al_limpieza_mes",
+      "al_vigilancia_mes",
+      "al_telefonista_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_5",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 10.91,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_especialista_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_6",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 11.23,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_jefe_linea_mes",
+      "al_oficio_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_7",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 13.52,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_conductor_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_8",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 12.41,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_auxiliar_admin_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_9",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 15.15,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_oficial_admin_mes",
+      "al_operador_mes",
+      "al_interprete_mes",
+      "al_ayudante_tecnico_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_10",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 16.56,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_contable_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_11",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 18.73,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_jefe_admin_mes",
+      "al_jefe_almacen_mes",
+      "al_titulado_medio_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_12",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 15.71,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_ayudante_comercial_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_13",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 19.32,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_jefe_comercial_mes"
+     ]
+    },
+    {
+     "id": "almeria_semana_14",
+     "name": "Plus desde la hora 47 de la semana",
+     "kind": "salary",
+     "replace": false,
+     "pay": "hour",
+     "amount": 20.68,
+     "weekFrom": 46,
+     "dayTo": 9,
+     "categories": [
+      "al_titulado_superior_mes",
+      "al_director_mes"
+     ]
+    }
+   ],
+   "placeExample": "El Ejido, Almería",
+   "weatherPlace": "Almería",
+   "detect": [
+    "almeria"
+   ],
+   "ownDays": {
+    "paid": 0,
+    "unpaid": 5,
+    "short": "Hasta 3 días al año sin sueldo. Se piden con 72 horas."
+   },
+   "permits": {
+    "medical_own": {
+     "paid": false,
+     "short": "El convenio no lo recoge como pagado.",
+     "hint": "El convenio de Almería no recoge el médico como permiso pagado. Si tu empresa te lo paga, apúntalo como «Otro permiso retribuido»."
+    },
+    "medical_child": {
+     "paid": false,
+     "short": "El convenio no lo recoge como pagado.",
+     "hint": "El convenio de Almería no recoge el médico como permiso pagado. Si tu empresa te lo paga, apúntalo como «Otro permiso retribuido»."
+    },
+    "family_hospital": {
+     "short": "5 días (ley vigente) por enfermedad grave, hospitalización o reposo domiciliario."
+    },
+    "family_death": {
+     "short": "Familia directa: 3 días, 5 con desplazamiento. Hasta segundo grado: 2, o 4.",
+     "hint": "Retribuido. Convenio art. 10: 3 días naturales por padres, hijos, hermanos o cónyuge, más 2 con desplazamiento. Hasta segundo grado: 2 días, o 4 con desplazamiento."
+    },
+    "marriage": {
+     "short": "16 días, también por pareja de hecho registrada.",
+     "hint": "Retribuido. Convenio art. 10: 16 días naturales, también al registrar una pareja de hecho."
+    },
+    "family_wedding": {
+     "hint": "Retribuido. Convenio art. 10: 1 día por matrimonio de un familiar de primer grado."
+    },
+    "moving_home": {
+     "maxDays": 2,
+     "short": "2 días por traslado de domicilio.",
+     "hint": "Retribuido. Convenio art. 10: 2 días por traslado de domicilio."
+    },
+    "personal_paid": {
+     "hint": "Convenio art. 10: 3 días de asuntos propios al año, sin sueldo. Se piden con 72 horas y no se pueden juntar."
+    },
+    "personal_unpaid": {
+     "hint": "Convenio art. 10: 3 días de asuntos propios al año, sin sueldo. Se piden con 72 horas y no se pueden juntar."
+    },
+    "public_duty": {
+     "hint": "Retribuido. Convenio art. 10: el tiempo indispensable para cumplir un deber inexcusable de carácter público o judicial."
+    },
+    "prenatal_adoption": {
+     "hint": "Retribuido. Convenio art. 10: el tiempo indispensable para exámenes prenatales, preparación al parto y las sesiones e informes de adopción o acogimiento, si caen dentro de tu jornada."
+    },
+    "lactation": {
+     "short": "1 hora al día hasta los 10 meses; 2 horas si vives fuera del municipio.",
+     "hint": "Retribuido. Convenio art. 10.d: 1 hora hasta que el menor cumpla 10 meses, al principio o al final de la jornada; 2 horas si vives fuera del municipio. Se puede cambiar por media hora menos de jornada."
+    },
+    "lactation_accumulated": {
+     "short": "Los días que acuerdes con la empresa.",
+     "hint": "Retribuido. El convenio permite acumularla en días completos según lo que acuerdes con la empresa.",
+     "guidance": "Pon los días que hayas acordado con la empresa: el convenio de Almería no fija un número."
+    },
+    "risk_pregnancy_lactation": {
+     "hint": "Suspensión por riesgo durante el embarazo o la lactancia natural (ET art. 48.7). La paga la Seguridad Social."
+    },
+    "care_reduction_child": {
+     "hint": "Convenio art. 10.b y ET art. 37.6: menor de 12 años y medio, persona con discapacidad o familiar hasta segundo grado que no pueda valerse por sí mismo. Reducción entre 1/8 y 1/2 de la jornada, con la misma reducción del salario."
+    }
+   },
+   "sickLeave": {
+    "accident": {
+     "types": [
+      "work_accident"
+     ],
+     "base": "averageSalary",
+     "steps": [
+      {
+       "fromDay": 1,
+       "percent": 100
+      }
+     ],
+     "text": "Accidente de trabajo: el convenio lo completa hasta el 100 % de tu salario medio ordinario."
+    },
+    "accident_prueba": {
+     "types": [
+      "work_accident"
+     ],
+     "base": "averageSalary",
+     "steps": [
+      {
+       "fromDay": 1,
+       "percent": 90
+      }
+     ],
+     "text": "Accidente de trabajo: el convenio lo completa hasta el 100 % de tu salario medio ordinario.",
+     "since": "2026-08-25"
+    }
+   },
+   "options": [
+    {
+     "id": "almeria_transporte",
+     "title": "Plus de transporte",
+     "question": "Solo si tu empresa no pone el transporte: 1 € por cada día que vas a trabajar (art. 16).",
+     "concepts": [
+      {
+       "id": "almeria_transporte",
+       "name": "Plus de transporte",
+       "kind": "expense",
+       "pay": "day",
+       "amount": 1.5
+      }
+     ],
+     "since": "2026-12-20"
+    },
+    {
+     "id": "almeria_turnos",
+     "title": "Trabajo a turnos",
+     "question": "Si tu empresa trabaja a turnos, la noche no lleva plus (art. 19). No cambia domingos ni festivos.",
+     "concepts": [
+      {
+       "id": "almeria_turnos_1",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 8.5813,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado",
+        "al_mozo",
+        "al_limpieza",
+        "al_vigilancia"
+       ]
+      },
+      {
+       "id": "almeria_turnos_2",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.55,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado",
+        "al_mozo",
+        "al_limpieza",
+        "al_vigilancia"
+       ]
+      },
+      {
+       "id": "almeria_turnos_3",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 8.8474,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista"
+       ]
+      },
+      {
+       "id": "almeria_turnos_4",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.91,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista"
+       ]
+      },
+      {
+       "id": "almeria_turnos_5",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 9.1013,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea",
+        "al_oficio"
+       ]
+      },
+      {
+       "id": "almeria_turnos_6",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 11.23,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea",
+        "al_oficio"
+       ]
+      },
+      {
+       "id": "almeria_turnos_7",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado_mes",
+        "al_mozo_mes",
+        "al_limpieza_mes",
+        "al_vigilancia_mes",
+        "al_telefonista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_8",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.55,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado_mes",
+        "al_mozo_mes",
+        "al_limpieza_mes",
+        "al_vigilancia_mes",
+        "al_telefonista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_9",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_10",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.91,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_11",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea_mes",
+        "al_oficio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_12",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 11.23,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea_mes",
+        "al_oficio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_13",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_conductor_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_14",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 13.52,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_conductor_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_15",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_auxiliar_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_16",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 12.41,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_auxiliar_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_17",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_oficial_admin_mes",
+        "al_operador_mes",
+        "al_interprete_mes",
+        "al_ayudante_tecnico_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_18",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 15.15,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_oficial_admin_mes",
+        "al_operador_mes",
+        "al_interprete_mes",
+        "al_ayudante_tecnico_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_19",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_contable_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_20",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 16.56,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_contable_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_21",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_22",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 18.73,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_23",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_ayudante_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_24",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 15.71,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_ayudante_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_25",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_26",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 19.32,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_27",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_almacen_mes",
+        "al_titulado_medio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_28",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 18.73,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_almacen_mes",
+        "al_titulado_medio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_29",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_titulado_superior_mes",
+        "al_director_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_30",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 20.68,
+       "from": "22:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_titulado_superior_mes",
+        "al_director_mes"
+       ]
+      }
+     ],
+     "excludes": [
+      "almeria_turnos_tarde"
+     ]
+    },
+    {
+     "id": "almeria_turnos_tarde",
+     "title": "Turnos con la tarde después de las 17:00",
+     "question": "Si trabajas a turnos y el de tarde empieza después de las 17:00: sin plus de 22:00 a 00:00 y un 15 % de 00:00 a 06:00 (art. 19). No cambia domingos ni festivos.",
+     "concepts": [
+      {
+       "id": "almeria_turnos_tarde_1",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 8.5813,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado",
+        "al_mozo",
+        "al_limpieza",
+        "al_vigilancia"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_2",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.55,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado",
+        "al_mozo",
+        "al_limpieza",
+        "al_vigilancia"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_3",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 8.8474,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_4",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.91,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_5",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 9.1013,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea",
+        "al_oficio"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_6",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 11.23,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea",
+        "al_oficio"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_7",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado_mes",
+        "al_mozo_mes",
+        "al_limpieza_mes",
+        "al_vigilancia_mes",
+        "al_telefonista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_8",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.55,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado_mes",
+        "al_mozo_mes",
+        "al_limpieza_mes",
+        "al_vigilancia_mes",
+        "al_telefonista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_9",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_10",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.91,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_11",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea_mes",
+        "al_oficio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_12",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 11.23,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea_mes",
+        "al_oficio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_13",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_conductor_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_14",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 13.52,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_conductor_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_15",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_auxiliar_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_16",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 12.41,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_auxiliar_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_17",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_oficial_admin_mes",
+        "al_operador_mes",
+        "al_interprete_mes",
+        "al_ayudante_tecnico_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_18",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 15.15,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_oficial_admin_mes",
+        "al_operador_mes",
+        "al_interprete_mes",
+        "al_ayudante_tecnico_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_19",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_contable_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_20",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 16.56,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_contable_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_21",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_22",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 18.73,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_23",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_ayudante_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_24",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 15.71,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_ayudante_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_25",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_26",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 19.32,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_27",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_almacen_mes",
+        "al_titulado_medio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_28",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 18.73,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_almacen_mes",
+        "al_titulado_medio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_29",
+       "name": "Noche a turnos",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 0.0,
+       "from": "22:00",
+       "to": "00:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_titulado_superior_mes",
+        "al_director_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_30",
+       "name": "Hora extra de noche a turnos",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 20.68,
+       "from": "22:00",
+       "to": "00:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_titulado_superior_mes",
+        "al_director_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_31",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 9.8685,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado",
+        "al_mozo",
+        "al_limpieza",
+        "al_vigilancia"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_32",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 11.8372,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado",
+        "al_mozo",
+        "al_limpieza",
+        "al_vigilancia"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_33",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.1745,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_34",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 12.2371,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_35",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 10.4665,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea",
+        "al_oficio"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_36",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 12.5952,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea",
+        "al_oficio"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_37",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 1.2872,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado_mes",
+        "al_mozo_mes",
+        "al_limpieza_mes",
+        "al_vigilancia_mes",
+        "al_telefonista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_38",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 11.8372,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_manipulado_mes",
+        "al_mozo_mes",
+        "al_limpieza_mes",
+        "al_vigilancia_mes",
+        "al_telefonista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_39",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 1.3271,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_40",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 12.2371,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_especialista_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_41",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 1.3652,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea_mes",
+        "al_oficio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_42",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 12.5952,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_linea_mes",
+        "al_oficio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_43",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 1.6549,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_conductor_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_44",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 15.1749,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_conductor_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_45",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 1.5197,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_auxiliar_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_46",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 13.9297,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_auxiliar_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_47",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 1.8574,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_oficial_admin_mes",
+        "al_operador_mes",
+        "al_interprete_mes",
+        "al_ayudante_tecnico_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_48",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 17.0074,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_oficial_admin_mes",
+        "al_operador_mes",
+        "al_interprete_mes",
+        "al_ayudante_tecnico_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_49",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 2.0263,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_contable_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_50",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 18.5863,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_contable_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_51",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 2.2963,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_52",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 21.0263,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_admin_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_53",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 1.925,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_ayudante_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_54",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 17.635,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_ayudante_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_55",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 2.3639,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_56",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 21.6839,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_comercial_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_57",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 2.2964,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_almacen_mes",
+        "al_titulado_medio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_58",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 21.0264,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_jefe_almacen_mes",
+        "al_titulado_medio_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_59",
+       "name": "Noche a turnos (15 %)",
+       "kind": "salary",
+       "replace": true,
+       "pay": "hour",
+       "amount": 2.5328,
+       "from": "00:00",
+       "to": "06:00",
+       "dayTo": 9,
+       "holiday": "never",
+       "categories": [
+        "al_titulado_superior_mes",
+        "al_director_mes"
+       ]
+      },
+      {
+       "id": "almeria_turnos_tarde_60",
+       "name": "Hora extra de noche a turnos (15 %)",
+       "kind": "overtime",
+       "replace": true,
+       "pay": "hour",
+       "amount": 23.2128,
+       "from": "00:00",
+       "to": "06:00",
+       "dayFrom": 9,
+       "holiday": "never",
+       "categories": [
+        "al_titulado_superior_mes",
+        "al_director_mes"
+       ]
+      }
+     ],
+     "excludes": [
+      "almeria_turnos"
+     ]
+    }
+   ]
+  }
+ ]
+}
