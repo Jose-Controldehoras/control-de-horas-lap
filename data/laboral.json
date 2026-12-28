@@ -529,5 +529,220 @@
       "effectiveFrom": "2026-01-01",
       "url": "https://bop.dipgra.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1768176033627-final-7144fa4c.pdf"
     }
-  ]
+  ],
+  "conventionProfiles": {
+    "frutas_almeria": {
+      "revision": "frutas-almeria-4a7593f8-normas-20261228",
+      "effectiveFrom": "2026-01-01",
+      "officialUrl": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/mapaNegociacionColectiva/descargarDocumento?uuid=2e13ae67-317c-11ec-90d8-3d7a1b0064a4",
+      "engine": 2,
+      "rules": [
+        {
+          "dailyLimit": 9,
+          "firstNightTo": "22:00",
+          "eveFrom": "24:00",
+          "since": "2018-09-01"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "almeria_semana_1",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 1.9687,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_manipulado",
+            "al_mozo",
+            "al_limpieza",
+            "al_vigilancia"
+          ]
+        },
+        {
+          "id": "almeria_semana_2",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 2.0626,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_especialista"
+          ]
+        },
+        {
+          "id": "almeria_semana_3",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 2.1287,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_jefe_linea",
+            "al_oficio"
+          ]
+        },
+        {
+          "id": "almeria_semana_4",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 10.55,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_manipulado_mes",
+            "al_mozo_mes",
+            "al_limpieza_mes",
+            "al_vigilancia_mes",
+            "al_telefonista_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_5",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 10.91,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_especialista_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_6",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 11.23,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_jefe_linea_mes",
+            "al_oficio_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_7",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 13.52,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_conductor_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_8",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 12.41,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_auxiliar_admin_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_9",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 15.15,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_oficial_admin_mes",
+            "al_operador_mes",
+            "al_interprete_mes",
+            "al_ayudante_tecnico_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_10",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 16.56,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_contable_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_11",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 18.73,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_jefe_admin_mes",
+            "al_jefe_almacen_mes",
+            "al_titulado_medio_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_12",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 15.71,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_ayudante_comercial_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_13",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 19.32,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_jefe_comercial_mes"
+          ]
+        },
+        {
+          "id": "almeria_semana_14",
+          "name": "Plus desde la hora 45 de la semana",
+          "kind": "salary",
+          "replace": false,
+          "pay": "hour",
+          "amount": 20.68,
+          "weekFrom": 44,
+          "dayTo": 9,
+          "categories": [
+            "al_titulado_superior_mes",
+            "al_director_mes"
+          ]
+        }
+      ]
+    }
+  }
 }
