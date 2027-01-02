@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T17:51:15Z",
+  "generatedAt": "2027-01-02T09:18:48Z",
   "smi": [
     {
       "revision": "smi-2022",
@@ -62,30 +62,35 @@
   ],
   "salaryTables": {
     "frutas_granada": {
-      "revision": "frutas-granada-2026-bop-gra-2026-005003",
-      "effectiveFrom": "2026-01-01",
-      "publishedAt": "2026-01-12",
-      "reference": "BOP-GRA-2026-005003",
-      "officialUrl": "https://bop.dipgra.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1768176033627-final-7144fa4c.pdf",
-      "summary": "Tabla oficial aplicable desde enero de 2026.",
+      "revision": "frutas-granada-2027-provisional-1",
+      "effectiveFrom": "2027-01-01",
+      "publishedAt": "2027-01-02",
+      "provisional": true,
+      "reference": "Acuerdo de 03/12/2026, pendiente de publicar en el BOP de Granada",
+      "officialUrl": "https://www.ugt-andalucia.com/web/granada/w/desconvocada-la-huelga-en-el-sector-del-manipulado-hortofruticola-de-la-provincia-de-granada",
+      "summary": "Precio acordado para 2027, todavia sin publicar en el BOP. Provisional: se corregira con la tabla oficial.",
       "rates": {
         "mozo": {
-          "normal": 9.73,
+          "normal": 10.14,
           "carencia": 0.04,
-          "night22": 9.77,
-          "nightRest": 11.73,
-          "extra": 11.73,
-          "extraNight22": 13.68,
-          "extraNightRest": 15.63
+          "night22": 10.18,
+          "nightRest": 12.22,
+          "extra": 12.22,
+          "extraNight22": 14.25,
+          "extraNightRest": 16.29,
+          "extraHolidayNight22": 18.32,
+          "extraHolidayNightRest": 20.36
         },
         "jefe": {
-          "normal": 10.72,
+          "normal": 11.13,
           "carencia": 0.05,
-          "night22": 11.45,
-          "nightRest": 13.74,
-          "extra": 13.74,
-          "extraNight22": 16.03,
-          "extraNightRest": 18.33
+          "night22": 11.89,
+          "nightRest": 14.26,
+          "extra": 14.26,
+          "extraNight22": 16.64,
+          "extraNightRest": 19.02,
+          "extraHolidayNight22": 21.39,
+          "extraHolidayNightRest": 23.77
         }
       }
     },
@@ -499,6 +504,18 @@
     }
   },
   "news": [
+    {
+      "id": "labor-convenio-frutas-granada-2027-provisional",
+      "kind": "labor_notice",
+      "source": "Convenio de Granada",
+      "title": "Precio hora de 2027: 10,18 € (provisional)",
+      "summary": "Patronal y sindicatos acordaron 10,18 €/h para manipulador o mozo, con el plus de carencia incluido, y 1 € más para jefes de línea y de equipo. Aún no ha salido en el BOP. Los precios de noche, festivo y hora extra son un cálculo de la app con las proporciones de 2026.",
+      "impact": "Si aceptas la tabla nueva, la app calcula enero con estos precios. Son provisionales y pueden cambiar cuando se publique la tabla oficial.",
+      "action": "Puedes aceptarla ya o esperar. Cuando salga la tabla oficial en el BOP, la app te ofrecerá la corregida si hay diferencias.",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "effectiveFrom": "2027-01-01",
+      "url": "https://www.ugt-andalucia.com/web/granada/w/desconvocada-la-huelga-en-el-sector-del-manipulado-hortofruticola-de-la-provincia-de-granada"
+    },
     {
       "id": "labor-smi-2027",
       "kind": "official_update",
